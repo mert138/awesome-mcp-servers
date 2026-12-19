@@ -82,6 +82,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 > [!NOTE]
 > We now have a [web-based directory](https://glama.ai/mcp/servers) that is synced with the repository.
 
+
 * 🔗 - [Aggregators](#aggregators)
 * 🤝 - [Agreements & Coordination](#agreements--coordination)
 * 🎨 - [Art & Culture](#art-and-culture)
@@ -94,7 +95,7 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 * 🖥️ - [Command Line](#command-line)
 * 💬 - [Communication](#communication)
 * 🗣️ - [Conversational AI](#conversational-ai)
-* 🔑 - [Cryptography](#cryptography)
+* 🔑 - [Cryptography](#cryptography)sd
 * 👤 - [Customer Data Platforms](#customer-data-platforms)
 * 🗄️ - [Databases](#databases)
 * 📊 - [Data Platforms](#data-platforms)
@@ -140,6 +141,9 @@ This list is for servers with a GitHub repo you install and run yourself. Lookin
 ### 🔗 <a name="aggregators"></a>Aggregators
 
 Servers for accessing many apps and tools through a single MCP server.
+
+ert138/win-agent-mcp
+ 🐍 🏠 🪟 - Windows 11 desktop control MCP server with a virtual cursor overlay, mouse-free UI Automation clicking, and pixel/state verification.
 - [actimod/onaa-protocol](https://github.com/actimod/onaa-protocol) [![actimod/onaa-protocol MCP server](https://glama.ai/mcp/servers/actimod/onaa-protocol/badges/score.svg)](https://glama.ai/mcp/servers/actimod/onaa-protocol) 🐍 ☁️ - Find stores where AI agents reach checkout (payment not tested), with tested checkout steps; hosted at api.onaa.net/mcp or run locally.
 - [inth3shadows/terse](https://github.com/inth3shadows/terse) [![inth3shadows/terse MCP server](https://glama.ai/mcp/servers/inth3shadows/terse/badges/score.svg)](https://glama.ai/mcp/servers/inth3shadows/terse) 🐍 🏠 🍎 🪟 🐧 - Transparent proxy that sits in front of any other MCP server and shrinks its tool output before it reaches the model. Lossless by default — a denser encoding of the same bytes, with a round-trip gate asserting an exact inverse, so nothing is dropped or summarised. Repeated calls to the same tool emit a delta against the prior result instead of the whole payload. Per-tool opt-in, no decode step, no model in the loop. `uv tool install terse-mcp` then `terse proxy -- <server>`
 - [402signalhq/402signal](https://github.com/402signalhq/402signal) [![402Signal MCP server](https://glama.ai/mcp/servers/402signalhq/402signal/badges/score.svg)](https://glama.ai/mcp/servers/402signalhq/402signal) 🐍 ☁️ - Checks and validates live x402 payment routes across Base, Solana and Algorand.
